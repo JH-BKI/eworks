@@ -1,0 +1,886 @@
+{
+  "version": 1,
+  "framePerSecond": 60,
+  "experience": "hts-historical-tour",
+  "scene": "scene-timelapse",
+  "autoPlay": false,
+  "items": [
+    {
+      "type": "clip",
+      "id": "clip-1",
+      "kind": "reset",
+      "label": "Hide Aug 2025",
+      "startTime": 0,
+      "reset": {
+        "durationSeconds": 0.001,
+        "position": { "enabled": false, "value": [0, 0, 0] },
+        "rotation": { "enabled": false, "value": [0, 0, 0] },
+        "scale": { "enabled": false, "value": [1, 1, 1] },
+        "visibility": { "enabled": true, "value": 0 }
+      },
+      "targets": [
+        {
+          "modelId": "date_2025_08",
+          "reset": {
+            "position": { "enabled": false, "value": [0, 0, 0] },
+            "rotation": { "enabled": false, "value": [0, 0, 0] },
+            "scale": { "enabled": false, "value": [1, 1, 1] },
+            "visibility": { "enabled": true, "value": 0 }
+          }
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "id": "clip-2",
+      "kind": "reset",
+      "label": "Hide Sep 2025",
+      "startTime": 0,
+      "reset": {
+        "durationSeconds": 0.001,
+        "position": { "enabled": false, "value": [0, 0, 0] },
+        "rotation": { "enabled": false, "value": [0, 0, 0] },
+        "scale": { "enabled": false, "value": [1, 1, 1] },
+        "visibility": { "enabled": true, "value": 0 }
+      },
+      "targets": [
+        {
+          "modelId": "date_2025_09",
+          "reset": {
+            "position": { "enabled": false, "value": [0, 0, 0] },
+            "rotation": { "enabled": false, "value": [0, 0, 0] },
+            "scale": { "enabled": false, "value": [1, 1, 1] },
+            "visibility": { "enabled": true, "value": 0 }
+          }
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "id": "clip-3",
+      "kind": "reset",
+      "label": "Hide Nov 2025",
+      "startTime": 0,
+      "reset": {
+        "durationSeconds": 0.001,
+        "position": { "enabled": false, "value": [0, 0, 0] },
+        "rotation": { "enabled": false, "value": [0, 0, 0] },
+        "scale": { "enabled": false, "value": [1, 1, 1] },
+        "visibility": { "enabled": true, "value": 0 }
+      },
+      "targets": [
+        {
+          "modelId": "date_2025_11",
+          "reset": {
+            "position": { "enabled": false, "value": [0, 0, 0] },
+            "rotation": { "enabled": false, "value": [0, 0, 0] },
+            "scale": { "enabled": false, "value": [1, 1, 1] },
+            "visibility": { "enabled": true, "value": 0 }
+          }
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "id": "clip-4",
+      "kind": "reset",
+      "label": "Hide Dec 2025",
+      "startTime": 0,
+      "reset": {
+        "durationSeconds": 0.001,
+        "position": { "enabled": false, "value": [0, 0, 0] },
+        "rotation": { "enabled": false, "value": [0, 0, 0] },
+        "scale": { "enabled": false, "value": [1, 1, 1] },
+        "visibility": { "enabled": true, "value": 0 }
+      },
+      "targets": [
+        {
+          "modelId": "date_2025_12",
+          "reset": {
+            "position": { "enabled": false, "value": [0, 0, 0] },
+            "rotation": { "enabled": false, "value": [0, 0, 0] },
+            "scale": { "enabled": false, "value": [1, 1, 1] },
+            "visibility": { "enabled": true, "value": 0 }
+          }
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "id": "clip-5",
+      "kind": "reset",
+      "label": "Hide May 2026",
+      "startTime": 0,
+      "reset": {
+        "durationSeconds": 0.001,
+        "position": { "enabled": false, "value": [0, 0, 0] },
+        "rotation": { "enabled": false, "value": [0, 0, 0] },
+        "scale": { "enabled": false, "value": [1, 1, 1] },
+        "visibility": { "enabled": true, "value": 0 }
+      },
+      "targets": [
+        {
+          "modelId": "date_2026_05",
+          "reset": {
+            "position": { "enabled": false, "value": [0, 0, 0] },
+            "rotation": { "enabled": false, "value": [0, 0, 0] },
+            "scale": { "enabled": false, "value": [1, 1, 1] },
+            "visibility": { "enabled": true, "value": 0 }
+          }
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "id": "clip-6",
+      "kind": "reset",
+      "label": "Hide Jul 2026",
+      "startTime": 0,
+      "reset": {
+        "durationSeconds": 0.001,
+        "position": { "enabled": false, "value": [0, 0, 0] },
+        "rotation": { "enabled": false, "value": [0, 0, 0] },
+        "scale": { "enabled": false, "value": [1, 1, 1] },
+        "visibility": { "enabled": true, "value": 0 }
+      },
+      "targets": [
+        {
+          "modelId": "date_2026_07",
+          "reset": {
+            "position": { "enabled": false, "value": [0, 0, 0] },
+            "rotation": { "enabled": false, "value": [0, 0, 0] },
+            "scale": { "enabled": false, "value": [1, 1, 1] },
+            "visibility": { "enabled": true, "value": 0 }
+          }
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "id": "clip-7",
+      "kind": "reset",
+      "label": "Hide Present",
+      "startTime": 0,
+      "reset": {
+        "durationSeconds": 0.001,
+        "position": { "enabled": false, "value": [0, 0, 0] },
+        "rotation": { "enabled": false, "value": [0, 0, 0] },
+        "scale": { "enabled": false, "value": [1, 1, 1] },
+        "visibility": { "enabled": true, "value": 0 }
+      },
+      "targets": [
+        {
+          "modelId": "date_now",
+          "reset": {
+            "position": { "enabled": false, "value": [0, 0, 0] },
+            "rotation": { "enabled": false, "value": [0, 0, 0] },
+            "scale": { "enabled": false, "value": [1, 1, 1] },
+            "visibility": { "enabled": true, "value": 0 }
+          }
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "id": "clip-8",
+      "kind": "reset",
+      "label": "Show Aug 2025",
+      "startTime": 4,
+      "reset": {
+        "durationSeconds": 0.001,
+        "position": { "enabled": false, "value": [0, 0, 0] },
+        "rotation": { "enabled": false, "value": [0, 0, 0] },
+        "scale": { "enabled": false, "value": [1, 1, 1] },
+        "visibility": { "enabled": true, "value": 1 }
+      },
+      "targets": [
+        {
+          "modelId": "date_2025_08",
+          "reset": {
+            "position": { "enabled": false, "value": [0, 0, 0] },
+            "rotation": { "enabled": false, "value": [0, 0, 0] },
+            "scale": { "enabled": false, "value": [1, 1, 1] },
+            "visibility": { "enabled": true, "value": 1 }
+          }
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "id": "clip-9",
+      "kind": "reset",
+      "label": "Hide Aug 2025",
+      "startTime": 8.6667,
+      "reset": {
+        "durationSeconds": 0.001,
+        "position": { "enabled": false, "value": [0, 0, 0] },
+        "rotation": { "enabled": false, "value": [0, 0, 0] },
+        "scale": { "enabled": false, "value": [1, 1, 1] },
+        "visibility": { "enabled": true, "value": 0 }
+      },
+      "targets": [
+        {
+          "modelId": "date_2025_08",
+          "reset": {
+            "position": { "enabled": false, "value": [0, 0, 0] },
+            "rotation": { "enabled": false, "value": [0, 0, 0] },
+            "scale": { "enabled": false, "value": [1, 1, 1] },
+            "visibility": { "enabled": true, "value": 0 }
+          }
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "id": "clip-10",
+      "kind": "reset",
+      "label": "Show Sep 2025",
+      "startTime": 8.6667,
+      "reset": {
+        "durationSeconds": 0.001,
+        "position": { "enabled": false, "value": [0, 0, 0] },
+        "rotation": { "enabled": false, "value": [0, 0, 0] },
+        "scale": { "enabled": false, "value": [1, 1, 1] },
+        "visibility": { "enabled": true, "value": 1 }
+      },
+      "targets": [
+        {
+          "modelId": "date_2025_09",
+          "reset": {
+            "position": { "enabled": false, "value": [0, 0, 0] },
+            "rotation": { "enabled": false, "value": [0, 0, 0] },
+            "scale": { "enabled": false, "value": [1, 1, 1] },
+            "visibility": { "enabled": true, "value": 1 }
+          }
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "id": "clip-11",
+      "kind": "reset",
+      "label": "Hide Sep 2025",
+      "startTime": 13.3333,
+      "reset": {
+        "durationSeconds": 0.001,
+        "position": { "enabled": false, "value": [0, 0, 0] },
+        "rotation": { "enabled": false, "value": [0, 0, 0] },
+        "scale": { "enabled": false, "value": [1, 1, 1] },
+        "visibility": { "enabled": true, "value": 0 }
+      },
+      "targets": [
+        {
+          "modelId": "date_2025_09",
+          "reset": {
+            "position": { "enabled": false, "value": [0, 0, 0] },
+            "rotation": { "enabled": false, "value": [0, 0, 0] },
+            "scale": { "enabled": false, "value": [1, 1, 1] },
+            "visibility": { "enabled": true, "value": 0 }
+          }
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "id": "clip-12",
+      "kind": "reset",
+      "label": "Show Nov 2025",
+      "startTime": 13.3333,
+      "reset": {
+        "durationSeconds": 0.001,
+        "position": { "enabled": false, "value": [0, 0, 0] },
+        "rotation": { "enabled": false, "value": [0, 0, 0] },
+        "scale": { "enabled": false, "value": [1, 1, 1] },
+        "visibility": { "enabled": true, "value": 1 }
+      },
+      "targets": [
+        {
+          "modelId": "date_2025_11",
+          "reset": {
+            "position": { "enabled": false, "value": [0, 0, 0] },
+            "rotation": { "enabled": false, "value": [0, 0, 0] },
+            "scale": { "enabled": false, "value": [1, 1, 1] },
+            "visibility": { "enabled": true, "value": 1 }
+          }
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "id": "clip-13",
+      "kind": "reset",
+      "label": "Hide Nov 2025",
+      "startTime": 17.3333,
+      "reset": {
+        "durationSeconds": 0.001,
+        "position": { "enabled": false, "value": [0, 0, 0] },
+        "rotation": { "enabled": false, "value": [0, 0, 0] },
+        "scale": { "enabled": false, "value": [1, 1, 1] },
+        "visibility": { "enabled": true, "value": 0 }
+      },
+      "targets": [
+        {
+          "modelId": "date_2025_11",
+          "reset": {
+            "position": { "enabled": false, "value": [0, 0, 0] },
+            "rotation": { "enabled": false, "value": [0, 0, 0] },
+            "scale": { "enabled": false, "value": [1, 1, 1] },
+            "visibility": { "enabled": true, "value": 0 }
+          }
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "id": "clip-14",
+      "kind": "reset",
+      "label": "Show Dec 2025",
+      "startTime": 17.3333,
+      "reset": {
+        "durationSeconds": 0.001,
+        "position": { "enabled": false, "value": [0, 0, 0] },
+        "rotation": { "enabled": false, "value": [0, 0, 0] },
+        "scale": { "enabled": false, "value": [1, 1, 1] },
+        "visibility": { "enabled": true, "value": 1 }
+      },
+      "targets": [
+        {
+          "modelId": "date_2025_12",
+          "reset": {
+            "position": { "enabled": false, "value": [0, 0, 0] },
+            "rotation": { "enabled": false, "value": [0, 0, 0] },
+            "scale": { "enabled": false, "value": [1, 1, 1] },
+            "visibility": { "enabled": true, "value": 1 }
+          }
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "id": "clip-15",
+      "kind": "reset",
+      "label": "Hide Dec 2025",
+      "startTime": 22,
+      "reset": {
+        "durationSeconds": 0.001,
+        "position": { "enabled": false, "value": [0, 0, 0] },
+        "rotation": { "enabled": false, "value": [0, 0, 0] },
+        "scale": { "enabled": false, "value": [1, 1, 1] },
+        "visibility": { "enabled": true, "value": 0 }
+      },
+      "targets": [
+        {
+          "modelId": "date_2025_12",
+          "reset": {
+            "position": { "enabled": false, "value": [0, 0, 0] },
+            "rotation": { "enabled": false, "value": [0, 0, 0] },
+            "scale": { "enabled": false, "value": [1, 1, 1] },
+            "visibility": { "enabled": true, "value": 0 }
+          }
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "id": "clip-16",
+      "kind": "reset",
+      "label": "Show May 2026",
+      "startTime": 22,
+      "reset": {
+        "durationSeconds": 0.001,
+        "position": { "enabled": false, "value": [0, 0, 0] },
+        "rotation": { "enabled": false, "value": [0, 0, 0] },
+        "scale": { "enabled": false, "value": [1, 1, 1] },
+        "visibility": { "enabled": true, "value": 1 }
+      },
+      "targets": [
+        {
+          "modelId": "date_2026_05",
+          "reset": {
+            "position": { "enabled": false, "value": [0, 0, 0] },
+            "rotation": { "enabled": false, "value": [0, 0, 0] },
+            "scale": { "enabled": false, "value": [1, 1, 1] },
+            "visibility": { "enabled": true, "value": 1 }
+          }
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "id": "clip-17",
+      "kind": "reset",
+      "label": "Hide May 2026",
+      "startTime": 26,
+      "reset": {
+        "durationSeconds": 0.001,
+        "position": { "enabled": false, "value": [0, 0, 0] },
+        "rotation": { "enabled": false, "value": [0, 0, 0] },
+        "scale": { "enabled": false, "value": [1, 1, 1] },
+        "visibility": { "enabled": true, "value": 0 }
+      },
+      "targets": [
+        {
+          "modelId": "date_2026_05",
+          "reset": {
+            "position": { "enabled": false, "value": [0, 0, 0] },
+            "rotation": { "enabled": false, "value": [0, 0, 0] },
+            "scale": { "enabled": false, "value": [1, 1, 1] },
+            "visibility": { "enabled": true, "value": 0 }
+          }
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "id": "clip-18",
+      "kind": "reset",
+      "label": "Show Jul 2026",
+      "startTime": 26,
+      "reset": {
+        "durationSeconds": 0.001,
+        "position": { "enabled": false, "value": [0, 0, 0] },
+        "rotation": { "enabled": false, "value": [0, 0, 0] },
+        "scale": { "enabled": false, "value": [1, 1, 1] },
+        "visibility": { "enabled": true, "value": 1 }
+      },
+      "targets": [
+        {
+          "modelId": "date_2026_07",
+          "reset": {
+            "position": { "enabled": false, "value": [0, 0, 0] },
+            "rotation": { "enabled": false, "value": [0, 0, 0] },
+            "scale": { "enabled": false, "value": [1, 1, 1] },
+            "visibility": { "enabled": true, "value": 1 }
+          }
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "id": "clip-19",
+      "kind": "reset",
+      "label": "Hide Jul 2026",
+      "startTime": 29.6,
+      "reset": {
+        "durationSeconds": 0.001,
+        "position": { "enabled": false, "value": [0, 0, 0] },
+        "rotation": { "enabled": false, "value": [0, 0, 0] },
+        "scale": { "enabled": false, "value": [1, 1, 1] },
+        "visibility": { "enabled": true, "value": 0 }
+      },
+      "targets": [
+        {
+          "modelId": "date_2026_07",
+          "reset": {
+            "position": { "enabled": false, "value": [0, 0, 0] },
+            "rotation": { "enabled": false, "value": [0, 0, 0] },
+            "scale": { "enabled": false, "value": [1, 1, 1] },
+            "visibility": { "enabled": true, "value": 0 }
+          }
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "id": "clip-20",
+      "kind": "reset",
+      "label": "Show Present",
+      "startTime": 29.6,
+      "reset": {
+        "durationSeconds": 0.001,
+        "position": { "enabled": false, "value": [0, 0, 0] },
+        "rotation": { "enabled": false, "value": [0, 0, 0] },
+        "scale": { "enabled": false, "value": [1, 1, 1] },
+        "visibility": { "enabled": true, "value": 1 }
+      },
+      "targets": [
+        {
+          "modelId": "date_now",
+          "reset": {
+            "position": { "enabled": false, "value": [0, 0, 0] },
+            "rotation": { "enabled": false, "value": [0, 0, 0] },
+            "scale": { "enabled": false, "value": [1, 1, 1] },
+            "visibility": { "enabled": true, "value": 1 }
+          }
+        }
+      ]
+    },
+    {
+      "type": "emit",
+      "id": "emit-hs-hide-start",
+      "time": 0,
+      "event": "hotspotsControl",
+      "label": "Hide period arrows",
+      "detail": {
+        "visible": false,
+        "ids": ["hotspot-tl-vip-visits", "hotspot-tl-foundations", "hotspot-tl-roof", "hotspot-tl-enclosing", "hotspot-tl-solar-garden", "hotspot-tl-almost-there", "hotspot-tl-present-day"]
+      }
+    },
+    {
+      "type": "emit",
+      "id": "emit-hs-hide-vip",
+      "time": 4,
+      "event": "hotspotsControl",
+      "label": "Hide period arrows",
+      "detail": {
+        "visible": false,
+        "ids": ["hotspot-tl-vip-visits", "hotspot-tl-foundations", "hotspot-tl-roof", "hotspot-tl-enclosing", "hotspot-tl-solar-garden", "hotspot-tl-almost-there", "hotspot-tl-present-day"]
+      }
+    },
+    {
+      "type": "emit",
+      "id": "emit-hs-show-vip",
+      "time": 4,
+      "event": "hotspotsControl",
+      "label": "Show VIP visits",
+      "detail": { "visible": true, "ids": "hotspot-tl-vip-visits" }
+    },
+    {
+      "type": "emit",
+      "id": "emit-hs-hide-vip-play",
+      "time": 4.15,
+      "event": "hotspotsControl",
+      "label": "Hide VIP visits once build plays",
+      "detail": {
+        "visible": false,
+        "ids": ["hotspot-tl-vip-visits", "hotspot-tl-foundations", "hotspot-tl-roof", "hotspot-tl-enclosing", "hotspot-tl-solar-garden", "hotspot-tl-almost-there", "hotspot-tl-present-day"]
+      }
+    },
+    {
+      "type": "emit",
+      "id": "emit-hs-hide-foundations",
+      "time": 8.6667,
+      "event": "hotspotsControl",
+      "label": "Hide period arrows",
+      "detail": {
+        "visible": false,
+        "ids": ["hotspot-tl-vip-visits", "hotspot-tl-foundations", "hotspot-tl-roof", "hotspot-tl-enclosing", "hotspot-tl-solar-garden", "hotspot-tl-almost-there", "hotspot-tl-present-day"]
+      }
+    },
+    {
+      "type": "emit",
+      "id": "emit-hs-show-foundations",
+      "time": 8.6667,
+      "event": "hotspotsControl",
+      "label": "Show Foundations",
+      "detail": { "visible": true, "ids": "hotspot-tl-foundations" }
+    },
+    {
+      "type": "emit",
+      "id": "emit-hs-hide-foundations-play",
+      "time": 8.8167,
+      "event": "hotspotsControl",
+      "label": "Hide Foundations once build plays",
+      "detail": {
+        "visible": false,
+        "ids": ["hotspot-tl-vip-visits", "hotspot-tl-foundations", "hotspot-tl-roof", "hotspot-tl-enclosing", "hotspot-tl-solar-garden", "hotspot-tl-almost-there", "hotspot-tl-present-day"]
+      }
+    },
+    {
+      "type": "emit",
+      "id": "emit-hs-hide-roof",
+      "time": 13.3333,
+      "event": "hotspotsControl",
+      "label": "Hide period arrows",
+      "detail": {
+        "visible": false,
+        "ids": ["hotspot-tl-vip-visits", "hotspot-tl-foundations", "hotspot-tl-roof", "hotspot-tl-enclosing", "hotspot-tl-solar-garden", "hotspot-tl-almost-there", "hotspot-tl-present-day"]
+      }
+    },
+    {
+      "type": "emit",
+      "id": "emit-hs-show-roof",
+      "time": 13.3333,
+      "event": "hotspotsControl",
+      "label": "Show We have a roof",
+      "detail": { "visible": true, "ids": "hotspot-tl-roof" }
+    },
+    {
+      "type": "emit",
+      "id": "emit-hs-hide-roof-play",
+      "time": 13.4833,
+      "event": "hotspotsControl",
+      "label": "Hide We have a roof once build plays",
+      "detail": {
+        "visible": false,
+        "ids": ["hotspot-tl-vip-visits", "hotspot-tl-foundations", "hotspot-tl-roof", "hotspot-tl-enclosing", "hotspot-tl-solar-garden", "hotspot-tl-almost-there", "hotspot-tl-present-day"]
+      }
+    },
+    {
+      "type": "emit",
+      "id": "emit-hs-hide-enclosing",
+      "time": 17.3333,
+      "event": "hotspotsControl",
+      "label": "Hide period arrows",
+      "detail": {
+        "visible": false,
+        "ids": ["hotspot-tl-vip-visits", "hotspot-tl-foundations", "hotspot-tl-roof", "hotspot-tl-enclosing", "hotspot-tl-solar-garden", "hotspot-tl-almost-there", "hotspot-tl-present-day"]
+      }
+    },
+    {
+      "type": "emit",
+      "id": "emit-hs-show-enclosing",
+      "time": 17.3333,
+      "event": "hotspotsControl",
+      "label": "Show Enclosing",
+      "detail": { "visible": true, "ids": "hotspot-tl-enclosing" }
+    },
+    {
+      "type": "emit",
+      "id": "emit-hs-hide-enclosing-play",
+      "time": 17.4833,
+      "event": "hotspotsControl",
+      "label": "Hide Enclosing once build plays",
+      "detail": {
+        "visible": false,
+        "ids": ["hotspot-tl-vip-visits", "hotspot-tl-foundations", "hotspot-tl-roof", "hotspot-tl-enclosing", "hotspot-tl-solar-garden", "hotspot-tl-almost-there", "hotspot-tl-present-day"]
+      }
+    },
+    {
+      "type": "emit",
+      "id": "emit-hs-hide-solar",
+      "time": 22,
+      "event": "hotspotsControl",
+      "label": "Hide period arrows",
+      "detail": {
+        "visible": false,
+        "ids": ["hotspot-tl-vip-visits", "hotspot-tl-foundations", "hotspot-tl-roof", "hotspot-tl-enclosing", "hotspot-tl-solar-garden", "hotspot-tl-almost-there", "hotspot-tl-present-day"]
+      }
+    },
+    {
+      "type": "emit",
+      "id": "emit-hs-show-solar",
+      "time": 22,
+      "event": "hotspotsControl",
+      "label": "Show Solar & garden",
+      "detail": { "visible": true, "ids": "hotspot-tl-solar-garden" }
+    },
+    {
+      "type": "emit",
+      "id": "emit-hs-hide-solar-play",
+      "time": 22.15,
+      "event": "hotspotsControl",
+      "label": "Hide Solar & garden once build plays",
+      "detail": {
+        "visible": false,
+        "ids": ["hotspot-tl-vip-visits", "hotspot-tl-foundations", "hotspot-tl-roof", "hotspot-tl-enclosing", "hotspot-tl-solar-garden", "hotspot-tl-almost-there", "hotspot-tl-present-day"]
+      }
+    },
+    {
+      "type": "emit",
+      "id": "emit-hs-hide-almost",
+      "time": 26,
+      "event": "hotspotsControl",
+      "label": "Hide period arrows",
+      "detail": {
+        "visible": false,
+        "ids": ["hotspot-tl-vip-visits", "hotspot-tl-foundations", "hotspot-tl-roof", "hotspot-tl-enclosing", "hotspot-tl-solar-garden", "hotspot-tl-almost-there", "hotspot-tl-present-day"]
+      }
+    },
+    {
+      "type": "emit",
+      "id": "emit-hs-show-almost",
+      "time": 26,
+      "event": "hotspotsControl",
+      "label": "Show Almost there",
+      "detail": { "visible": true, "ids": "hotspot-tl-almost-there" }
+    },
+    {
+      "type": "emit",
+      "id": "emit-hs-hide-almost-play",
+      "time": 26.15,
+      "event": "hotspotsControl",
+      "label": "Hide Almost there once build plays",
+      "detail": {
+        "visible": false,
+        "ids": ["hotspot-tl-vip-visits", "hotspot-tl-foundations", "hotspot-tl-roof", "hotspot-tl-enclosing", "hotspot-tl-solar-garden", "hotspot-tl-almost-there", "hotspot-tl-present-day"]
+      }
+    },
+    {
+      "type": "emit",
+      "id": "emit-hs-hide-present",
+      "time": 29.6,
+      "event": "hotspotsControl",
+      "label": "Hide period arrows",
+      "detail": {
+        "visible": false,
+        "ids": ["hotspot-tl-vip-visits", "hotspot-tl-foundations", "hotspot-tl-roof", "hotspot-tl-enclosing", "hotspot-tl-solar-garden", "hotspot-tl-almost-there", "hotspot-tl-present-day"]
+      }
+    },
+    {
+      "type": "emit",
+      "id": "emit-hs-show-present",
+      "time": 29.6,
+      "event": "hotspotsControl",
+      "label": "Show Present day",
+      "detail": { "visible": true, "ids": "hotspot-tl-present-day" }
+    },
+    {
+      "type": "emit",
+      "id": "emit-1",
+      "time": 29.6,
+      "event": "event:hts-timelapse-sequence-end",
+      "label": "End of build",
+      "detail": {}
+    }
+  ],
+  "rowOrder": [
+    ["clip-1"],
+    ["clip-2"],
+    ["clip-3"],
+    ["clip-4"],
+    ["clip-5"],
+    ["clip-6"],
+    ["clip-7"],
+    ["clip-8"],
+    ["clip-9"],
+    ["clip-10"],
+    ["clip-11"],
+    ["clip-12"],
+    ["clip-13"],
+    ["clip-14"],
+    ["clip-15"],
+    ["clip-16"],
+    ["clip-17"],
+    ["clip-18"],
+    ["clip-19"],
+    ["clip-20"],
+    ["emit-hs-hide-start"],
+    ["emit-hs-hide-vip"],
+    ["emit-hs-show-vip"],
+    ["emit-hs-hide-vip-play"],
+    ["emit-hs-hide-foundations"],
+    ["emit-hs-show-foundations"],
+    ["emit-hs-hide-foundations-play"],
+    ["emit-hs-hide-roof"],
+    ["emit-hs-show-roof"],
+    ["emit-hs-hide-roof-play"],
+    ["emit-hs-hide-enclosing"],
+    ["emit-hs-show-enclosing"],
+    ["emit-hs-hide-enclosing-play"],
+    ["emit-hs-hide-solar"],
+    ["emit-hs-show-solar"],
+    ["emit-hs-hide-solar-play"],
+    ["emit-hs-hide-almost"],
+    ["emit-hs-show-almost"],
+    ["emit-hs-hide-almost-play"],
+    ["emit-hs-hide-present"],
+    ["emit-hs-show-present"]
+  ],
+  "chapters": [
+    {
+      "id": "chapter-1",
+      "label": "Breaking Ground",
+      "color": "#ff8800",
+      "startTime": 0,
+      "endTime": 4
+    },
+    {
+      "id": "chapter-2",
+      "label": "VIP visits",
+      "color": "#ff8800",
+      "startTime": 4,
+      "endTime": 8.6
+    },
+    {
+      "id": "chapter-3",
+      "label": "Foundations",
+      "color": "#ff8800",
+      "startTime": 8.6,
+      "endTime": 13.3
+    },
+    {
+      "id": "chapter-4",
+      "label": "We have a roof!",
+      "color": "#ff8800",
+      "startTime": 13.3,
+      "endTime": 17.3
+    },
+    {
+      "id": "chapter-5",
+      "label": "Enclosing",
+      "color": "#ff8800",
+      "startTime": 17.33,
+      "endTime": 22
+    },
+    {
+      "id": "chapter-6",
+      "label": "Solar & garden",
+      "color": "#ff8800",
+      "startTime": 22,
+      "endTime": 26
+    },
+    {
+      "id": "chapter-7",
+      "label": "Almost there!",
+      "color": "#ff8800",
+      "startTime": 26,
+      "endTime": 29.6
+    },
+    {
+      "id": "chapter-8",
+      "label": "Present day",
+      "color": "#ff8800",
+      "startTime": 29.6,
+      "endTime": 30
+    }
+  ],
+  "regions": [
+    {
+      "id": "region-1",
+      "label": "The build starts JUL 2025!",
+      "color": "#4488ff",
+      "startTime": 0,
+      "endTime": 4
+    },
+    {
+      "id": "region-2",
+      "label": "Dignitaries visit the site",
+      "color": "#4488ff",
+      "startTime": 4,
+      "endTime": 8.6
+    },
+    {
+      "id": "region-3",
+      "label": "Slab goes in and frame goes up!",
+      "color": "#4488ff",
+      "startTime": 8.6,
+      "endTime": 13.3
+    },
+    {
+      "id": "region-4",
+      "label": "The build is taking shape!",
+      "color": "#4488ff",
+      "startTime": 13.3,
+      "endTime": 17.3
+    },
+    {
+      "id": "region-5",
+      "label": "Roof completed!",
+      "color": "#4488ff",
+      "startTime": 17.3,
+      "endTime": 22
+    },
+    {
+      "id": "region-6",
+      "label": "Solar installed and garden landscaped!",
+      "color": "#4488ff",
+      "startTime": 22,
+      "endTime": 26
+    },
+    {
+      "id": "region-7",
+      "label": "Landscaping completed, almost done!",
+      "color": "#4488ff",
+      "startTime": 26,
+      "endTime": 29.6
+    },
+    {
+      "id": "region-8",
+      "label": "Click on the hotspots below to tour the facilities!",
+      "color": "#4488ff",
+      "startTime": 29.6,
+      "endTime": 30
+    }
+  ]
+}

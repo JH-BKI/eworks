@@ -1,0 +1,30 @@
+/* Intro card stays inside #uiContainer. Absolute, not fixed. No 100vw. */
+
+.hts-historical-tour-intro {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    display: flex;
+    align-items: safe center;
+    justify-content: center;
+    padding: 1rem;
+    pointer-events: none;
+    overflow: auto;
+    container-type: size;
+}
+
+.hts-historical-tour-intro > .card {
+    pointer-events: auto;
+    /* Photo is 80% of the player frame tall and 16:9 wide. 1.6rem adds back this overlay's vertical padding. +3rem is the card's side padding. */
+    width: min(calc((80cqh + 1.6rem) * 16 / 9 + 3rem), 100%);
+    max-width: 100%;
+    max-height: none;
+    overflow: visible;
+}
+
+.hts-historical-tour-intro__copy img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+}

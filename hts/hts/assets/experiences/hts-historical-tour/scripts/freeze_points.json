@@ -1,0 +1,18 @@
+{
+  "file": "hume_tech_school_timelapse_draco.glb",
+  "groups": { "build": "Build", "ambient": "Ambient" },
+  "babylonFrameRate": 60,
+  "buildEndFrame": 1776,
+  "ambientLoopFrames": [0, 240],
+  "note": "Babylon's glTF loader uses 60 frames per second, so babylonFrame = time * 60. The Build group's last key is frame 1776 (29.6 s), so the final stop is 1776, not 1800.",
+  "stops": [
+    { "index": 0, "id": "start",       "date": null,         "label": "Start",                          "time": 0.0,     "babylonFrame": 0 },
+    { "index": 1, "id": "sod-turning", "date": "2025-08-06", "label": "Sod turning",                    "time": 4.0,     "babylonFrame": 240 },
+    { "index": 2, "id": "slab-frame",  "date": "2025-09-22", "label": "Slab & timber frame",            "time": 8.6667,  "babylonFrame": 520 },
+    { "index": 3, "id": "roof-walls",  "date": "2025-11-05", "label": "Roof on, walls framed",          "time": 13.3333, "babylonFrame": 800 },
+    { "index": 4, "id": "enclosing",   "date": "2025-12-04", "label": "Enclosing",                      "time": 17.3333, "babylonFrame": 1040 },
+    { "index": 5, "id": "garden-in",   "date": "2026-05-22", "label": "Building done, garden going in", "time": 22.0,    "babylonFrame": 1320 },
+    { "index": 6, "id": "almost",      "date": "2026-07-14", "label": "Almost there",                   "time": 26.0,    "babylonFrame": 1560 },
+    { "index": 7, "id": "present",     "date": null,         "label": "Present",                        "time": 29.6,    "babylonFrame": 1776 }
+  ]
+}

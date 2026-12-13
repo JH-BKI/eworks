@@ -1,0 +1,1834 @@
+{
+  "version": "0.1.0",
+  "webxr": {
+    "vrEnabled": false,
+    "arEnabled": false
+  },
+  "general": {
+    "backgroundColor": [
+      0.1,
+      0.1,
+      0.15
+    ],
+    "title": "HTS Historical Tour - WORK IN PROGRESS",
+    "description": "Placeholder historical tour. The introduction is the first scene.",
+    "showSplash": false,
+    "tracking": {
+      "startTimeStamp": null,
+      "completedSessions": []
+    },
+    "hotspotTerminology": "point of interest",
+    "preserveLookDirection": true,
+    "ui": {
+      "hud": {
+        "leaveSessionButton": false,
+        "progressDrawer": false
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "help",
+      "config": {
+        "showHudButton": true,
+        "title": "Help and settings"
+      },
+      "tab-content": {
+        "Description": {
+          "title": "About this activity",
+          "description": "What you will do.",
+          "content": "<p>Placeholder about copy for the HTS Historical Tour.</p><ul><li><strong>Explore.</strong> Use the arrows to move between locations.</li><li><strong>Look.</strong> Drag to look around each 360 photo.</li><li><strong>Learn.</strong> Click disc markers for placeholder information.</li></ul>"
+        },
+        "Controls": {
+          "title": "Controls",
+          "description": "How to look and move.",
+          "content": "<ul><li>Drag to look around.</li><li>Click an arrow to change location.</li><li>Click a disc marker to open information.</li></ul>"
+        }
+      }
+    },
+    {
+      "name": "sceneGroups",
+      "config": {
+        "showHudButton": true,
+        "returnLabel": "GO BACK",
+        "groups": [
+          {
+            "id": "vip-visit",
+            "label": "VIP Visit - AUG 2025",
+            "periods": [
+              {
+                "id": "location-1-placeholder",
+                "label": "Location #1: Placeholder",
+                "sceneId": "scene-01",
+                "order": 0
+              },
+              {
+                "id": "location-2-placeholder",
+                "label": "Location #2: Placeholder",
+                "sceneId": "scene-02",
+                "order": 1
+              },
+              {
+                "id": "location-3-placeholder",
+                "label": "Location #3: Placeholder",
+                "sceneId": "scene-03",
+                "order": 2
+              },
+              {
+                "id": "location-4-placeholder",
+                "label": "Location #4: Placeholder",
+                "sceneId": "scene-04",
+                "order": 3
+              },
+              {
+                "id": "location-5-placeholder",
+                "label": "Location #5: Placeholder",
+                "sceneId": "scene-05",
+                "order": 4
+              },
+              {
+                "id": "location-6-placeholder",
+                "label": "Location #6: Placeholder",
+                "sceneId": "scene-06",
+                "order": 5
+              }
+            ],
+            "defaultSceneId": "scene-timelapse"
+          },
+          {
+            "id": "foundations",
+            "label": "Foundations - SEP 2025",
+            "periods": [
+              {
+                "id": "location-7-placeholder",
+                "label": "Location #7: Placeholder",
+                "sceneId": "scene-07",
+                "order": 0
+              },
+              {
+                "id": "location-8-placeholder",
+                "label": "Location #8: Placeholder",
+                "sceneId": "scene-08",
+                "order": 1
+              },
+              {
+                "id": "location-9-placeholder",
+                "label": "Location #9: Placeholder",
+                "sceneId": "scene-09",
+                "order": 2
+              },
+              {
+                "id": "location-10-placeholder",
+                "label": "Location #10: Placeholder",
+                "sceneId": "scene-10",
+                "order": 3
+              }
+            ],
+            "defaultSceneId": "scene-timelapse"
+          },
+          {
+            "id": "we-have-a-roof",
+            "label": "We have a roof! - NOV 2025",
+            "periods": [
+              {
+                "id": "roof-01",
+                "label": "roof -01",
+                "sceneId": "scene-21",
+                "order": 0
+              },
+              {
+                "id": "roof-02",
+                "label": "roof -02",
+                "sceneId": "scene-22",
+                "order": 1
+              },
+              {
+                "id": "roof-03",
+                "label": "roof -03",
+                "sceneId": "scene-23",
+                "order": 2
+              },
+              {
+                "id": "roof-04",
+                "label": "roof -04",
+                "sceneId": "scene-24",
+                "order": 3
+              },
+              {
+                "id": "roof-05",
+                "label": "roof -05",
+                "sceneId": "scene-25",
+                "order": 4
+              },
+              {
+                "id": "roof-06",
+                "label": "roof -06",
+                "sceneId": "scene-26",
+                "order": 5
+              }
+            ],
+            "defaultSceneId": "scene-timelapse"
+          },
+          {
+            "id": "enclosing",
+            "label": "Enclosing - DEC 2025",
+            "periods": [
+              {
+                "id": "enclosing-01",
+                "label": "enclosing -01",
+                "sceneId": "scene-31",
+                "order": 0
+              },
+              {
+                "id": "enclosing-02",
+                "label": "enclosing -02",
+                "sceneId": "scene-32",
+                "order": 1
+              },
+              {
+                "id": "enclosing-03",
+                "label": "enclosing -03",
+                "sceneId": "scene-33",
+                "order": 2
+              }
+            ],
+            "defaultSceneId": "scene-timelapse"
+          },
+          {
+            "id": "solar-garden",
+            "label": "Solar & garden - MAY 2026",
+            "periods": [
+              {
+                "id": "solar-garden-01",
+                "label": "solar-garden - 01",
+                "sceneId": "scene-41",
+                "order": 0
+              },
+              {
+                "id": "solar-garden-02",
+                "label": "solar-garden - 02",
+                "sceneId": "scene-42",
+                "order": 1
+              },
+              {
+                "id": "solar-garden-03",
+                "label": "solar-garden - 03",
+                "sceneId": "scene-43",
+                "order": 2
+              },
+              {
+                "id": "solar-garden-04",
+                "label": "solar-garden - 04",
+                "sceneId": "scene-44",
+                "order": 3
+              },
+              {
+                "id": "solar-garden-05",
+                "label": "solar-garden - 05",
+                "sceneId": "scene-45",
+                "order": 4
+              },
+              {
+                "id": "solar-garden-06",
+                "label": "solar-garden - 06",
+                "sceneId": "scene-46",
+                "order": 5
+              },
+              {
+                "id": "solar-garden-07",
+                "label": "solar-garden - 07",
+                "sceneId": "scene-47",
+                "order": 6
+              },
+              {
+                "id": "solar-garden-08",
+                "label": "solar-garden - 08",
+                "sceneId": "scene-48",
+                "order": 7
+              },
+              {
+                "id": "solar-garden-09",
+                "label": "solar-garden - 09",
+                "sceneId": "scene-49",
+                "order": 8
+              }
+            ],
+            "defaultSceneId": "scene-timelapse"
+          },
+          {
+            "id": "almost-there",
+            "label": "Almost there - JUL 2026",
+            "periods": [
+              {
+                "id": "almost-there-01",
+                "label": "almost-there - 01",
+                "sceneId": "scene-51",
+                "order": 0
+              },
+              {
+                "id": "almost-there-02",
+                "label": "almost-there - 02",
+                "sceneId": "scene-52",
+                "order": 1
+              },
+              {
+                "id": "almost-there-03",
+                "label": "almost-there - 03",
+                "sceneId": "scene-53",
+                "order": 2
+              },
+              {
+                "id": "almost-there-04",
+                "label": "almost-there - 04",
+                "sceneId": "scene-54",
+                "order": 3
+              },
+              {
+                "id": "almost-there-05",
+                "label": "almost-there - 05",
+                "sceneId": "scene-55",
+                "order": 4
+              },
+              {
+                "id": "almost-there-06",
+                "label": "almost-there - 06",
+                "sceneId": "scene-56",
+                "order": 5
+              },
+              {
+                "id": "almost-there-07",
+                "label": "almost-there - 07",
+                "sceneId": "scene-57",
+                "order": 6
+              },
+              {
+                "id": "almost-there-08",
+                "label": "almost-there - 08",
+                "sceneId": "scene-58",
+                "order": 7
+              },
+              {
+                "id": "almost-there-09",
+                "label": "almost-there - 09",
+                "sceneId": "scene-59",
+                "order": 8
+              },
+              {
+                "id": "almost-there-10",
+                "label": "almost-there - 10",
+                "sceneId": "scene-60",
+                "order": 9
+              },
+              {
+                "id": "almost-there-11",
+                "label": "almost-there - 11",
+                "sceneId": "scene-61",
+                "order": 10
+              }
+            ],
+            "defaultSceneId": "scene-timelapse"
+          },
+          {
+            "id": "present-day",
+            "label": "Present day - NOW",
+            "periods": [],
+            "defaultSceneId": "scene-timelapse"
+          }
+        ]
+      }
+    }
+  ],
+  "initialScene": "scene-00",
+  "scenes": [
+    {
+      "scene": {
+        "id": "scene-00",
+        "type": "2d",
+        "title": "HTS Historical Tour",
+        "nextSceneId": "scene-timelapse",
+        "customCss": "./assets/experiences/hts-historical-tour/styles/hts-historical-tour.css",
+        "customScript": "./assets/experiences/hts-historical-tour/scripts/hts-historical-tour-intro.js",
+        "description": "<img src=\"./assets/experiences/hts-historical-tour/images/hume-tech-school-splash-1920x1080.png\" alt=\"Hume Tech School\">",
+        "plugins": [],
+        "tracking": {
+          "visited": false
+        }
+      }
+    },
+    {
+      "scene": {
+        "id": "scene-01",
+        "type": "360",
+        "image": "./assets/experiences/hts-historical-tour/360/IMG_20250806_093754_00_068.jpg",
+        "title": "VIP visit #1: Ceremony & dignitaries ",
+        "description": "Ceremony",
+        "tracking": {
+          "visited": false
+        },
+        "plugins": []
+      },
+      "camera": {
+        "alpha": 15.838404,
+        "beta": 1.10184,
+        "radius": 0.0001,
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "lowerRadiusLimit": 0,
+        "upperRadiusLimit": 0,
+        "allowPanning": false,
+        "preserveLookDirection": false
+      },
+      "hotspots": [
+        
+        
+      ]
+    },
+    {
+      "scene": {
+        "id": "scene-02",
+        "type": "360",
+        "image": "./assets/experiences/hts-historical-tour/360/IMG_20250806_094408_00_083.jpg",
+        "title": "VIP visit #2: Golden Shovel",
+        "description": "Golden Shovel",
+        "tracking": {
+          "visited": false
+        },
+        "plugins": []
+      },
+      "camera": {
+        "alpha": 12.678648,
+        "beta": 0.760583,
+        "radius": 0.0001,
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "lowerRadiusLimit": 0,
+        "upperRadiusLimit": 0,
+        "allowPanning": false,
+        "preserveLookDirection": false
+      },
+      "hotspots": [
+        
+        
+      ]
+    },
+    {
+      "scene": {
+        "id": "scene-03",
+        "type": "360",
+        "image": "./assets/experiences/hts-historical-tour/360/IMG_20250806_095206_00_086.jpg",
+        "title": "VIP visit #3",
+        "description": "Placeholder description for location #3.",
+        "tracking": {
+          "visited": false
+        },
+        "plugins": []
+      },
+      "camera": {
+        "alpha": 14.399381,
+        "beta": 1.557416,
+        "radius": 0.0001,
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "lowerRadiusLimit": 0,
+        "upperRadiusLimit": 0,
+        "allowPanning": false,
+        "preserveLookDirection": false
+      },
+      "hotspots": [
+        
+        
+      ]
+    },
+    {
+      "scene": {
+        "id": "scene-04",
+        "type": "360",
+        "image": "./assets/experiences/hts-historical-tour/360/IMG_20250806_095321_00_090.jpg",
+        "title": "VIP visit #4",
+        "description": "Placeholder description for location #4.",
+        "tracking": {
+          "visited": false
+        },
+        "plugins": []
+      },
+      "camera": {
+        "alpha": 15.877437,
+        "beta": 1.547916,
+        "radius": 0.0001,
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "lowerRadiusLimit": 0,
+        "upperRadiusLimit": 0,
+        "allowPanning": false,
+        "preserveLookDirection": false
+      },
+      "hotspots": [
+        
+      ]
+    },
+    {
+      "scene": {
+        "id": "scene-05",
+        "type": "360",
+        "image": "./assets/experiences/hts-historical-tour/360/IMG_20250806_095534_00_095.jpg",
+        "title": "VIP visit #5",
+        "description": "Placeholder description for location #5.",
+        "tracking": {
+          "visited": false
+        },
+        "plugins": []
+      },
+      "camera": {
+        "alpha": 15.501293,
+        "beta": 1.509936,
+        "radius": 0.0001,
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "lowerRadiusLimit": 0,
+        "upperRadiusLimit": 0,
+        "allowPanning": false,
+        "preserveLookDirection": false
+      },
+      "hotspots": [
+        
+      ]
+    },
+    {
+      "scene": {
+        "id": "scene-06",
+        "type": "360",
+        "image": "./assets/experiences/hts-historical-tour/360/IMG_20250806_095742_00_101.jpg",
+        "title": "VIP visit #6:",
+        "description": "Placeholder description for location #6.",
+        "tracking": {
+          "visited": false
+        },
+        "plugins": []
+      },
+      "camera": {
+        "alpha": 13.26202,
+        "beta": 1.498147,
+        "radius": 0.0001,
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "lowerRadiusLimit": 0,
+        "upperRadiusLimit": 0,
+        "allowPanning": false,
+        "preserveLookDirection": false
+      },
+      "hotspots": [
+        
+        
+      ]
+    },
+    {
+      "scene": {
+        "id": "scene-07",
+        "type": "360",
+        "image": "./assets/experiences/hts-historical-tour/360/IMG_20250916_140010_00_merged.jpg",
+        "title": "Location #7: Placeholder",
+        "description": "Placeholder description for location #7.",
+        "tracking": {
+          "visited": false
+        },
+        "plugins": []
+      },
+      "camera": {
+        "alpha": 15.854008,
+        "beta": 1.509847,
+        "radius": 0.0001,
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "lowerRadiusLimit": 0,
+        "upperRadiusLimit": 0,
+        "allowPanning": false,
+        "preserveLookDirection": false
+      },
+      "hotspots": [
+        
+        
+      ]
+    },
+    {
+      "scene": {
+        "id": "scene-08",
+        "type": "360",
+        "image": "./assets/experiences/hts-historical-tour/360/IMG_20250922_092049_00_merged.jpg",
+        "title": "Location #8: Placeholder",
+        "description": "Placeholder description for location #8.",
+        "tracking": {
+          "visited": false
+        },
+        "plugins": []
+      },
+      "camera": {
+        "alpha": 21.281455,
+        "beta": 1.555073,
+        "radius": 0.0001,
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "lowerRadiusLimit": 0,
+        "upperRadiusLimit": 0,
+        "allowPanning": false,
+        "preserveLookDirection": false
+      },
+      "hotspots": [
+        
+        
+      ]
+    },
+    {
+      "scene": {
+        "id": "scene-09",
+        "type": "360",
+        "image": "./assets/experiences/hts-historical-tour/360/IMG_20250922_092240_00_merged.jpg",
+        "title": "Location #9: Placeholder",
+        "description": "Placeholder description for location #9.",
+        "tracking": {
+          "visited": false
+        },
+        "plugins": []
+      },
+      "camera": {
+        "alpha": 22.981203,
+        "beta": 1.359831,
+        "radius": 0.0001,
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "lowerRadiusLimit": 0,
+        "upperRadiusLimit": 0,
+        "allowPanning": false,
+        "preserveLookDirection": false
+      },
+      "hotspots": [
+        
+        
+      ]
+    },
+    {
+      "scene": {
+        "id": "scene-10",
+        "type": "360",
+        "image": "./assets/experiences/hts-historical-tour/360/IMG_20250922_092441_00_merged.jpg",
+        "title": "Location #10: Placeholder",
+        "description": "Placeholder description for location #10.",
+        "tracking": {
+          "visited": false
+        },
+        "plugins": []
+      },
+      "camera": {
+        "alpha": 22.463727,
+        "beta": 1.522408,
+        "radius": 0.0001,
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "lowerRadiusLimit": 0,
+        "upperRadiusLimit": 0,
+        "allowPanning": false,
+        "preserveLookDirection": false
+      },
+      "hotspots": [
+        
+      ]
+    },
+    {
+      "scene": {
+        "id": "scene-timelapse",
+        "type": "3d-viewer",
+        "title": "Construction timelapse",
+        "description": "The Hume Tech School builds itself. Press Continue at each construction date.",
+        "customScript": "./assets/experiences/hts-historical-tour/scripts/hts-historical-tour-timelapse.js",
+        "customCss": "./assets/experiences/hts-historical-tour/styles/hts-timelapse-timeline.css",
+        "plugins": [          
+          "zoomIndicator",
+          "resetView",
+          {
+            "name": "annotations",
+            "config": {
+              "labelScreenScale": {
+                "enabled": true,
+                "planeHeightM": 2.5,
+                "referenceDistance": 90,
+                "minFactor": 0.4,
+                "maxFactor": 2.5
+              }
+            }
+          },          
+        {
+          "name": "sequenceLabelOverlay",
+          "config": {
+            "position": "top-left",
+            "showChapterLabel": true,
+            "showRegionLabel": true
+          }
+        }
+        ],
+        "tracking": {
+          "visited": false
+        }
+      },
+      "camera": {
+        "alpha": 0.8,
+        "beta": 1.15,
+        "radius": 90,
+        "fov": 0.9,
+        "target": [0, 4, 0],
+        "lowerRadiusLimit": 20,
+        "upperRadiusLimit": 180,
+        "lowerBetaLimit": 0.2,
+        "upperBetaLimit": 1.45,
+        "allowPanning": true,
+        "panningDistanceLimit": 40,
+        "preserveLookDirection": false
+      },
+      "models": [
+        {
+          "id": "hts-timelapse",
+          "path": "./assets/experiences/hts-historical-tour/3D/hume_tech_school_timelapse_draco.glb",
+          "position": [0, 0, 0],
+          "rotation": [0, 0, 0],
+          "scale": [1, 1, 1],
+          "playEmbeddedAnimations": false
+        },
+        {
+          "id": "shovel_gold",
+          "path": "./assets/experiences/hts-historical-tour/3D/shovel_gold.glb",
+          "position": [0, 0, 0],
+          "rotation": [0, 0, 0],
+          "scale": [32, 32, 32],
+          "showModelOnLoad": true
+        },
+        {
+          "id": "date_2025_08",
+          "path": "./assets/experiences/hts-historical-tour/3D/date_2025_08.glb",
+          "position": [0, 28, 0],
+          "rotation": [0, 180, 0],
+          "scale": [15, 15, 15],
+          "showModelOnLoad": false
+        },
+        {
+          "id": "date_2025_09",
+          "path": "./assets/experiences/hts-historical-tour/3D/date_2025_09.glb",
+          "position": [0, 28, 0],
+          "rotation": [0, 180, 0],
+          "scale": [15, 15, 15],
+          "showModelOnLoad": false
+        },
+        {
+          "id": "date_2025_11",
+          "path": "./assets/experiences/hts-historical-tour/3D/date_2025_11.glb",
+          "position": [0, 28, 0],
+          "rotation": [0, 180, 0],
+          "scale": [15, 15, 15],
+          "showModelOnLoad": false
+        },
+        {
+          "id": "date_2025_12",
+          "path": "./assets/experiences/hts-historical-tour/3D/date_2025_12.glb",
+          "position": [0, 28, 0],
+          "rotation": [0, 180, 0],
+          "scale": [15, 15, 15],
+          "showModelOnLoad": false
+        },
+        {
+          "id": "date_2026_05",
+          "path": "./assets/experiences/hts-historical-tour/3D/date_2026_05.glb",
+          "position": [0, 28, 0],
+          "rotation": [0, 180, 0],
+          "scale": [15, 15, 15],
+          "showModelOnLoad": false
+        },
+        {
+          "id": "date_2026_07",
+          "path": "./assets/experiences/hts-historical-tour/3D/date_2026_07.glb",
+          "position": [0, 28, 0],
+          "rotation": [0, 180, 0],
+          "scale": [15, 15, 15],
+          "showModelOnLoad": false
+        },
+        {
+          "id": "date_now",
+          "path": "./assets/experiences/hts-historical-tour/3D/date_now.glb",
+          "position": [0, 28, 0],
+          "rotation": [0, 180, 0],
+          "scale": [15, 15, 15],
+          "showModelOnLoad": false
+        }
+      ],
+      "annotations": [
+        {
+          "id": "ann-tl-vip-visits",
+          "target": { "position": [0, 10, 0] },
+          "label": { "text": "VIP visits", "offset": [0, 3, 0], "lineAnchor": "bottom-center" },
+          "line": { "colorHex": "#49dff3", "radius": 0.03 },
+          "style": { "frameBackgroundHex": "#ffffff", "frameBorderHex": "#49dff380", "textColorHex": "#1e293b", "fontSizePx": 148, "borderThicknessPx": 8 },
+          "billboard": true,
+          "visibleByDefault": false,
+          "renderOnTop": true
+        },
+        {
+          "id": "ann-tl-foundations",
+          "target": { "position": [0, 10, 0] },
+          "label": { "text": "Foundations", "offset": [0, 3, 0], "lineAnchor": "bottom-center" },
+          "line": { "colorHex": "#49dff3", "radius": 0.03 },
+          "style": { "frameBackgroundHex": "#ffffff", "frameBorderHex": "#49dff380", "textColorHex": "#1e293b", "fontSizePx": 148, "borderThicknessPx": 8 },
+          "billboard": true,
+          "visibleByDefault": false,
+          "renderOnTop": true
+        },
+        {
+          "id": "ann-tl-roof",
+          "target": { "position": [0, 10, 0] },
+          "label": { "text": "We have a roof", "offset": [0, 3, 0], "lineAnchor": "bottom-center" },
+          "line": { "colorHex": "#49dff3", "radius": 0.03 },
+          "style": { "frameBackgroundHex": "#ffffff", "frameBorderHex": "#49dff380", "textColorHex": "#1e293b", "fontSizePx": 148, "borderThicknessPx": 8 },
+          "billboard": true,
+          "visibleByDefault": false,
+          "renderOnTop": true
+        },
+        {
+          "id": "ann-tl-enclosing",
+          "target": { "position": [0, 10, 0] },
+          "label": { "text": "Enclosing", "offset": [0, 3, 0], "lineAnchor": "bottom-center" },
+          "line": { "colorHex": "#49dff3", "radius": 0.03 },
+          "style": { "frameBackgroundHex": "#ffffff", "frameBorderHex": "#49dff380", "textColorHex": "#1e293b", "fontSizePx": 148, "borderThicknessPx": 8 },
+          "billboard": true,
+          "visibleByDefault": false,
+          "renderOnTop": true
+        },
+        {
+          "id": "ann-tl-solar-garden",
+          "target": { "position": [0, 10, 0] },
+          "label": { "text": "Solar & garden", "offset": [0, 3, 0], "lineAnchor": "bottom-center" },
+          "line": { "colorHex": "#49dff3", "radius": 0.03 },
+          "style": { "frameBackgroundHex": "#ffffff", "frameBorderHex": "#49dff380", "textColorHex": "#1e293b", "fontSizePx": 148, "borderThicknessPx": 8 },
+          "billboard": true,
+          "visibleByDefault": false,
+          "renderOnTop": true
+        },
+        {
+          "id": "ann-tl-almost-there",
+          "target": { "position": [0, 10, 0] },
+          "label": { "text": "Almost there", "offset": [0, 3, 0], "lineAnchor": "bottom-center" },
+          "line": { "colorHex": "#49dff3", "radius": 0.03 },
+          "style": { "frameBackgroundHex": "#ffffff", "frameBorderHex": "#49dff380", "textColorHex": "#1e293b", "fontSizePx": 148, "borderThicknessPx": 8 },
+          "billboard": true,
+          "visibleByDefault": false,
+          "renderOnTop": true
+        },
+        {
+          "id": "ann-tl-present-day",
+          "target": { "position": [0, 10, 0] },
+          "label": { "text": "Present day", "offset": [0, 3, 0], "lineAnchor": "bottom-center" },
+          "line": { "colorHex": "#49dff3", "radius": 0.03 },
+          "style": { "frameBackgroundHex": "#ffffff", "frameBorderHex": "#49dff380", "textColorHex": "#1e293b", "fontSizePx": 148, "borderThicknessPx": 8 },
+          "billboard": true,
+          "visibleByDefault": false,
+          "renderOnTop": true
+        }
+      ],
+      "hotspots": [
+        {
+          "id": "hotspot-tl-vip-visits",
+          "type": "navigation",
+          "visuals": { "visualsEnabled": true, "baseColor": [0.02, 0.15, 0.29], "hoverEmissiveMultiplier": 2, "hoverScaleMultiplier": 1.1, "selectEmissiveMultiplier": 1.2, "selectScaleMultiplier": 1.2 },
+          "label": { "text": "VIP visits", "annotationId": "ann-tl-vip-visits", "labelVisibility": "hover" },
+          "title": "VIP visits",
+          "description": "Placeholder destination. Set the scene this arrow opens.",
+          "position": [0, 15, 0],
+          "size": 1,
+          "marker": { "type": "3D", "path": "./assets/core/3D/hotspot-marker-arrow.glb" },
+          "tracking": { "visited": false },
+          "customProperties": { "targetScene": "scene-01" },
+          "scaleWithZoom": true
+        },
+        {
+          "id": "hotspot-tl-foundations",
+          "type": "navigation",
+          "visuals": { "visualsEnabled": true, "baseColor": [0.02, 0.15, 0.29], "hoverEmissiveMultiplier": 2, "hoverScaleMultiplier": 1.1, "selectEmissiveMultiplier": 1.2, "selectScaleMultiplier": 1.2 },
+          "label": { "text": "Foundations", "annotationId": "ann-tl-foundations", "labelVisibility": "hover" },
+          "title": "Foundations",
+          "description": "Placeholder destination. Set the scene this arrow opens.",
+          "position": [0, 15, 0],
+          "size": 1,
+          "marker": { "type": "3D", "path": "./assets/core/3D/hotspot-marker-arrow.glb" },
+          "tracking": { "visited": false },
+          "customProperties": { "targetScene": "scene-07" },
+          "scaleWithZoom": true
+        },
+        {
+          "id": "hotspot-tl-roof",
+          "type": "navigation",
+          "visuals": { "visualsEnabled": true, "baseColor": [0.02, 0.15, 0.29], "hoverEmissiveMultiplier": 2, "hoverScaleMultiplier": 1.1, "selectEmissiveMultiplier": 1.2, "selectScaleMultiplier": 1.2 },
+          "label": { "text": "We have a roof", "annotationId": "ann-tl-roof", "labelVisibility": "hover" },
+          "title": "We have a roof",
+          "description": "Placeholder destination. Set the scene this arrow opens.",
+          "position": [0, 15, 0],
+          "size": 1,
+          "marker": { "type": "3D", "path": "./assets/core/3D/hotspot-marker-arrow.glb" },
+          "tracking": { "visited": false },
+          "customProperties": { "targetScene": "scene-21" },
+          "scaleWithZoom": true
+        },
+        {
+          "id": "hotspot-tl-enclosing",
+          "type": "navigation",
+          "visuals": { "visualsEnabled": true, "baseColor": [0.02, 0.15, 0.29], "hoverEmissiveMultiplier": 2, "hoverScaleMultiplier": 1.1, "selectEmissiveMultiplier": 1.2, "selectScaleMultiplier": 1.2 },
+          "label": { "text": "Enclosing", "annotationId": "ann-tl-enclosing", "labelVisibility": "hover" },
+          "title": "Enclosing",
+          "description": "Placeholder destination. Set the scene this arrow opens.",
+          "position": [0, 15, 0],
+          "size": 1,
+          "marker": { "type": "3D", "path": "./assets/core/3D/hotspot-marker-arrow.glb" },
+          "tracking": { "visited": false },
+          "customProperties": { "targetScene": "scene-31" },
+          "scaleWithZoom": true
+        },
+        {
+          "id": "hotspot-tl-solar-garden",
+          "type": "navigation",
+          "visuals": { "visualsEnabled": true, "baseColor": [0.02, 0.15, 0.29], "hoverEmissiveMultiplier": 2, "hoverScaleMultiplier": 1.1, "selectEmissiveMultiplier": 1.2, "selectScaleMultiplier": 1.2 },
+          "label": { "text": "Solar & garden", "annotationId": "ann-tl-solar-garden", "labelVisibility": "hover" },
+          "title": "Solar & garden",
+          "description": "Placeholder destination. Set the scene this arrow opens.",
+          "position": [0, 15, 0],
+          "size": 1,
+          "marker": { "type": "3D", "path": "./assets/core/3D/hotspot-marker-arrow.glb" },
+          "tracking": { "visited": false },
+          "customProperties": { "targetScene": "scene-41" },
+          "scaleWithZoom": true
+        },
+        {
+          "id": "hotspot-tl-almost-there",
+          "type": "navigation",
+          "visuals": { "visualsEnabled": true, "baseColor": [0.02, 0.15, 0.29], "hoverEmissiveMultiplier": 2, "hoverScaleMultiplier": 1.1, "selectEmissiveMultiplier": 1.2, "selectScaleMultiplier": 1.2 },
+          "label": { "text": "Almost there", "annotationId": "ann-tl-almost-there", "labelVisibility": "hover" },
+          "title": "Almost there",
+          "description": "Placeholder destination. Set the scene this arrow opens.",
+          "position": [0, 15, 0],
+          "size": 1,
+          "marker": { "type": "3D", "path": "./assets/core/3D/hotspot-marker-arrow.glb" },
+          "tracking": { "visited": false },
+          "customProperties": { "targetScene": "scene-51" },
+          "scaleWithZoom": true
+        },
+        {
+          "id": "hotspot-tl-present-day",
+          "type": "navigation",
+          "visuals": { "visualsEnabled": true, "baseColor": [0.02, 0.15, 0.29], "hoverEmissiveMultiplier": 2, "hoverScaleMultiplier": 1.1, "selectEmissiveMultiplier": 1.2, "selectScaleMultiplier": 1.2 },
+          "label": { "text": "Present day", "annotationId": "ann-tl-present-day", "labelVisibility": "hover" },
+          "title": "Present day",
+          "description": "Placeholder destination. Set the scene this arrow opens.",
+          "position": [0, 15, 0],
+          "size": 1,
+          "marker": { "type": "3D", "path": "./assets/core/3D/hotspot-marker-arrow.glb" },
+          "tracking": { "visited": false },
+          "customProperties": { "targetScene": "scene-61" },
+          "scaleWithZoom": true
+        }
+      ]
+    },
+    {
+      "scene": {
+        "id": "scene-21",
+        "type": "360",
+        "image": "./assets/experiences/hts-historical-tour/360/IMG_20251105_151118_00_180.jpg",
+        "title": "roof -01",
+        "description": "Placeholder description for location",
+        "tracking": {
+          "visited": false
+        },
+        "plugins": []
+      },
+      "camera": {
+        "alpha": 15.490386,
+        "beta": 1.742869,
+        "radius": 0.0001,
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "lowerRadiusLimit": 0,
+        "upperRadiusLimit": 0,
+        "allowPanning": false,
+        "preserveLookDirection": false
+      },
+      "hotspots": [
+        
+      ]
+    }
+    ,
+    {
+      "scene": {
+        "id": "scene-22",
+        "type": "360",
+        "image": "./assets/experiences/hts-historical-tour/360/IMG_20251105_151514_00_182.jpg",
+        "title": "roof -02",
+        "description": "Placeholder description for location",
+        "tracking": {
+          "visited": false
+        },
+        "plugins": []
+      },
+      "camera": {
+        "alpha": 16.661754,
+        "beta": 1.482149,
+        "radius": 0.0001,
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "lowerRadiusLimit": 0,
+        "upperRadiusLimit": 0,
+        "allowPanning": false,
+        "preserveLookDirection": false
+      },
+      "hotspots": [
+        
+      ]
+    },
+    {
+      "scene": {
+        "id": "scene-23",
+        "type": "360",
+        "image": "./assets/experiences/hts-historical-tour/360/IMG_20251105_151741_00_183.jpg",
+        "title": "roof -03",
+        "description": "Placeholder description for location",
+        "tracking": {
+          "visited": false
+        },
+        "plugins": []
+      },
+      "camera": {
+        "alpha": 13.735008,
+        "beta": 1.535287,
+        "radius": 0.0001,
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "lowerRadiusLimit": 0,
+        "upperRadiusLimit": 0,
+        "allowPanning": false,
+        "preserveLookDirection": false
+      },
+      "hotspots": [
+        
+      ]
+    },
+    {
+      "scene": {
+        "id": "scene-24",
+        "type": "360",
+        "image": "./assets/experiences/hts-historical-tour/360/IMG_20251105_152147_00_185.jpg",
+        "title": "roof -04",
+        "description": "Placeholder description for location",
+        "tracking": {
+          "visited": false
+        },
+        "plugins": []
+      },
+      "camera": {
+        "alpha": 14.182351,
+        "beta": 1.528287,
+        "radius": 0.0001,
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "lowerRadiusLimit": 0,
+        "upperRadiusLimit": 0,
+        "allowPanning": false,
+        "preserveLookDirection": false
+      },
+      "hotspots": [
+        
+      ]
+    },
+    {
+      "scene": {
+        "id": "scene-25",
+        "type": "360",
+        "image": "./assets/experiences/hts-historical-tour/360/IMG_20251105_153221_00_191.jpg",
+        "title": "roof -05",
+        "description": "Placeholder description for location",
+        "tracking": {
+          "visited": false
+        },
+        "plugins": []
+      },
+      "camera": {
+        "alpha": 12.690682,
+        "beta": 1.431572,
+        "radius": 0.0001,
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "lowerRadiusLimit": 0,
+        "upperRadiusLimit": 0,
+        "allowPanning": false,
+        "preserveLookDirection": false
+      },
+      "hotspots": [
+        
+      ]
+    },
+    {
+      "scene": {
+        "id": "scene-26",
+        "type": "360",
+        "image": "./assets/experiences/hts-historical-tour/360/IMG_20251105_153316_00_193.jpg",
+        "title": "roof -06",
+        "description": "Placeholder description for location",
+        "tracking": {
+          "visited": false
+        },
+        "plugins": []
+      },
+      "camera": {
+        "alpha": 12.068833,
+        "beta": 1.374408,
+        "radius": 0.0001,
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "lowerRadiusLimit": 0,
+        "upperRadiusLimit": 0,
+        "allowPanning": false,
+        "preserveLookDirection": false
+      },
+      "hotspots": [
+        
+      ]
+    },
+    {
+      "scene": {
+        "id": "scene-31",
+        "type": "360",
+        "image": "./assets/experiences/hts-historical-tour/360/IMG_20251204_095020_00_206.jpg",
+        "title": "enclosing -01",
+        "description": "Placeholder description for location",
+        "tracking": {
+          "visited": false
+        },
+        "plugins": []
+      },
+      "camera": {
+        "alpha": 20.934638,
+        "beta": 1.589559,
+        "radius": 0.0001,
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "lowerRadiusLimit": 0,
+        "upperRadiusLimit": 0,
+        "allowPanning": false,
+        "preserveLookDirection": false
+      },
+      "hotspots": [
+        
+      ]
+    },
+    {
+      "scene": {
+        "id": "scene-32",
+        "type": "360",
+        "image": "./assets/experiences/hts-historical-tour/360/IMG_20251204_095557_00_210.jpg",
+        "title": "enclosing -02",
+        "description": "Placeholder description for location",
+        "tracking": {
+          "visited": false
+        },
+        "plugins": []
+      },
+      "camera": {
+        "alpha": 20.249181,
+        "beta": 1.329921,
+        "radius": 0.0001,
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "lowerRadiusLimit": 0,
+        "upperRadiusLimit": 0,
+        "allowPanning": false,
+        "preserveLookDirection": false
+      },
+      "hotspots": [
+        
+      ]
+    },
+    {
+      "scene": {
+        "id": "scene-33",
+        "type": "360",
+        "image": "./assets/experiences/hts-historical-tour/360/IMG_20251204_100007_00_212.jpg",
+        "title": "enclosing -03",
+        "description": "Placeholder description for location",
+        "tracking": {
+          "visited": false
+        },
+        "plugins": []
+      },
+      "camera": {
+        "alpha": 18.514364,
+        "beta": 1.630537,
+        "radius": 0.0001,
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "lowerRadiusLimit": 0,
+        "upperRadiusLimit": 0,
+        "allowPanning": false,
+        "preserveLookDirection": false
+      },
+      "hotspots": [
+        
+      ]
+    },
+    {
+      "scene": {
+        "id": "scene-41",
+        "type": "360",
+        "image": "./assets/experiences/hts-historical-tour/360/20260522/IMG_20260522_162842_00_112.jpg",
+        "title": "solar-garden - 01",
+        "description": "Placeholder description for location",
+        "tracking": {
+          "visited": false
+        },
+        "plugins": []
+      },
+      "camera": {
+        "alpha": 18.514364,
+        "beta": 1.630537,
+        "radius": 0.0001,
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "lowerRadiusLimit": 0,
+        "upperRadiusLimit": 0,
+        "allowPanning": false,
+        "preserveLookDirection": false
+      },
+      "hotspots": [
+        
+      ]
+    },
+    {
+      "scene": {
+        "id": "scene-42",
+        "type": "360",
+        "image": "./assets/experiences/hts-historical-tour/360/20260522/IMG_20260522_160307_00_085.jpg",
+        "title": "solar-garden - 02",
+        "description": "Placeholder description for location",
+        "tracking": {
+          "visited": false
+        },
+        "plugins": []
+      },
+      "camera": {
+        "alpha": 18.514364,
+        "beta": 1.630537,
+        "radius": 0.0001,
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "lowerRadiusLimit": 0,
+        "upperRadiusLimit": 0,
+        "allowPanning": false,
+        "preserveLookDirection": false
+      },
+      "hotspots": [
+        
+      ]
+    },
+    {
+      "scene": {
+        "id": "scene-43",
+        "type": "360",
+        "image": "./assets/experiences/hts-historical-tour/360/20260522/IMG_20260522_160411_00_086.jpg",
+        "title": "solar-garden - 03",
+        "description": "Placeholder description for location",
+        "tracking": {
+          "visited": false
+        },
+        "plugins": []
+      },
+      "camera": {
+        "alpha": 18.514364,
+        "beta": 1.630537,
+        "radius": 0.0001,
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "lowerRadiusLimit": 0,
+        "upperRadiusLimit": 0,
+        "allowPanning": false,
+        "preserveLookDirection": false
+      },
+      "hotspots": [
+        
+      ]
+    },
+    {
+      "scene": {
+        "id": "scene-44",
+        "type": "360",
+        "image": "./assets/experiences/hts-historical-tour/360/20260522/IMG_20260522_160625_00_088.jpg",
+        "title": "solar-garden - 04",
+        "description": "Placeholder description for location",
+        "tracking": {
+          "visited": false
+        },
+        "plugins": []
+      },
+      "camera": {
+        "alpha": 18.514364,
+        "beta": 1.630537,
+        "radius": 0.0001,
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "lowerRadiusLimit": 0,
+        "upperRadiusLimit": 0,
+        "allowPanning": false,
+        "preserveLookDirection": false
+      },
+      "hotspots": [
+        
+      ]
+    },
+    {
+      "scene": {
+        "id": "scene-45",
+        "type": "360",
+        "image": "./assets/experiences/hts-historical-tour/360/20260522/IMG_20260522_161003_00_092.jpg",
+        "title": "solar-garden - 05",
+        "description": "Placeholder description for location",
+        "tracking": {
+          "visited": false
+        },
+        "plugins": []
+      },
+      "camera": {
+        "alpha": 18.514364,
+        "beta": 1.630537,
+        "radius": 0.0001,
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "lowerRadiusLimit": 0,
+        "upperRadiusLimit": 0,
+        "allowPanning": false,
+        "preserveLookDirection": false
+      },
+      "hotspots": [
+        
+      ]
+    },
+    {
+      "scene": {
+        "id": "scene-46",
+        "type": "360",
+        "image": "./assets/experiences/hts-historical-tour/360/20260522/IMG_20260522_161226_00_097.jpg",
+        "title": "solar-garden - 06",
+        "description": "Placeholder description for location",
+        "tracking": {
+          "visited": false
+        },
+        "plugins": []
+      },
+      "camera": {
+        "alpha": 18.514364,
+        "beta": 1.630537,
+        "radius": 0.0001,
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "lowerRadiusLimit": 0,
+        "upperRadiusLimit": 0,
+        "allowPanning": false,
+        "preserveLookDirection": false
+      },
+      "hotspots": [
+        
+      ]
+    },
+    {
+      "scene": {
+        "id": "scene-47",
+        "type": "360",
+        "image": "./assets/experiences/hts-historical-tour/360/20260522/IMG_20260522_162100_00_101.jpg",
+        "title": "solar-garden - 07",
+        "description": "Placeholder description for location",
+        "tracking": {
+          "visited": false
+        },
+        "plugins": []
+      },
+      "camera": {
+        "alpha": 18.514364,
+        "beta": 1.630537,
+        "radius": 0.0001,
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "lowerRadiusLimit": 0,
+        "upperRadiusLimit": 0,
+        "allowPanning": false,
+        "preserveLookDirection": false
+      },
+      "hotspots": [
+        
+      ]
+    },
+    {
+      "scene": {
+        "id": "scene-48",
+        "type": "360",
+        "image": "./assets/experiences/hts-historical-tour/360/20260522/IMG_20260522_162328_00_104.jpg",
+        "title": "solar-garden - 08",
+        "description": "Placeholder description for location",
+        "tracking": {
+          "visited": false
+        },
+        "plugins": []
+      },
+      "camera": {
+        "alpha": 18.514364,
+        "beta": 1.630537,
+        "radius": 0.0001,
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "lowerRadiusLimit": 0,
+        "upperRadiusLimit": 0,
+        "allowPanning": false,
+        "preserveLookDirection": false
+      },
+      "hotspots": [
+        
+      ]
+    },
+    {
+      "scene": {
+        "id": "scene-49",
+        "type": "360",
+        "image": "./assets/experiences/hts-historical-tour/360/20260522/IMG_20260522_162552_00_107.jpg",
+        "title": "solar-garden - 09",
+        "description": "Placeholder description for location",
+        "tracking": {
+          "visited": false
+        },
+        "plugins": []
+      },
+      "camera": {
+        "alpha": 18.514364,
+        "beta": 1.630537,
+        "radius": 0.0001,
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "lowerRadiusLimit": 0,
+        "upperRadiusLimit": 0,
+        "allowPanning": false,
+        "preserveLookDirection": false
+      },
+      "hotspots": [
+        
+      ]
+    },
+    {
+      "scene": {
+        "id": "scene-51",
+        "type": "360",
+        "image": "./assets/experiences/hts-historical-tour/360/20260714/IMG_20260714_145754_00_114.jpg",
+        "title": "almost-there - 01",
+        "description": "Placeholder description for location",
+        "tracking": {
+          "visited": false
+        },
+        "plugins": []
+      },
+      "camera": {
+        "alpha": 18.514364,
+        "beta": 1.630537,
+        "radius": 0.0001,
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "lowerRadiusLimit": 0,
+        "upperRadiusLimit": 0,
+        "allowPanning": false,
+        "preserveLookDirection": false
+      },
+      "hotspots": [
+        
+      ]
+    },
+    {
+      "scene": {
+        "id": "scene-52",
+        "type": "360",
+        "image": "./assets/experiences/hts-historical-tour/360/20260714/IMG_20260714_151430_00_116.jpg",
+        "title": "almost-there - 02",
+        "description": "Placeholder description for location",
+        "tracking": {
+          "visited": false
+        },
+        "plugins": []
+      },
+      "camera": {
+        "alpha": 18.514364,
+        "beta": 1.630537,
+        "radius": 0.0001,
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "lowerRadiusLimit": 0,
+        "upperRadiusLimit": 0,
+        "allowPanning": false,
+        "preserveLookDirection": false
+      },
+      "hotspots": [
+        
+      ]
+    },
+    {
+      "scene": {
+        "id": "scene-53",
+        "type": "360",
+        "image": "./assets/experiences/hts-historical-tour/360/20260714/IMG_20260714_151814_00_122.jpg",
+        "title": "almost-there - 03",
+        "description": "Placeholder description for location",
+        "tracking": {
+          "visited": false
+        },
+        "plugins": []
+      },
+      "camera": {
+        "alpha": 18.514364,
+        "beta": 1.630537,
+        "radius": 0.0001,
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "lowerRadiusLimit": 0,
+        "upperRadiusLimit": 0,
+        "allowPanning": false,
+        "preserveLookDirection": false
+      },
+      "hotspots": [
+        
+      ]
+    },
+    {
+      "scene": {
+        "id": "scene-54",
+        "type": "360",
+        "image": "./assets/experiences/hts-historical-tour/360/20260714/IMG_20260714_152454_00_126.jpg",
+        "title": "almost-there - 04",
+        "description": "Placeholder description for location",
+        "tracking": {
+          "visited": false
+        },
+        "plugins": []
+      },
+      "camera": {
+        "alpha": 18.514364,
+        "beta": 1.630537,
+        "radius": 0.0001,
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "lowerRadiusLimit": 0,
+        "upperRadiusLimit": 0,
+        "allowPanning": false,
+        "preserveLookDirection": false
+      },
+      "hotspots": [
+        
+      ]
+    },
+    {
+      "scene": {
+        "id": "scene-55",
+        "type": "360",
+        "image": "./assets/experiences/hts-historical-tour/360/20260714/IMG_20260714_152901_00_128.jpg",
+        "title": "almost-there - 05",
+        "description": "Placeholder description for location",
+        "tracking": {
+          "visited": false
+        },
+        "plugins": []
+      },
+      "camera": {
+        "alpha": 18.514364,
+        "beta": 1.630537,
+        "radius": 0.0001,
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "lowerRadiusLimit": 0,
+        "upperRadiusLimit": 0,
+        "allowPanning": false,
+        "preserveLookDirection": false
+      },
+      "hotspots": [
+        
+      ]
+    },
+    {
+      "scene": {
+        "id": "scene-56",
+        "type": "360",
+        "image": "./assets/experiences/hts-historical-tour/360/20260714/IMG_20260714_153023_00_131.jpg",
+        "title": "almost-there - 06",
+        "description": "Placeholder description for location",
+        "tracking": {
+          "visited": false
+        },
+        "plugins": []
+      },
+      "camera": {
+        "alpha": 18.514364,
+        "beta": 1.630537,
+        "radius": 0.0001,
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "lowerRadiusLimit": 0,
+        "upperRadiusLimit": 0,
+        "allowPanning": false,
+        "preserveLookDirection": false
+      },
+      "hotspots": [
+        
+      ]
+    },
+    {
+      "scene": {
+        "id": "scene-57",
+        "type": "360",
+        "image": "./assets/experiences/hts-historical-tour/360/20260714/IMG_20260714_153630_00_133.jpg",
+        "title": "almost-there - 07",
+        "description": "Placeholder description for location",
+        "tracking": {
+          "visited": false
+        },
+        "plugins": []
+      },
+      "camera": {
+        "alpha": 18.514364,
+        "beta": 1.630537,
+        "radius": 0.0001,
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "lowerRadiusLimit": 0,
+        "upperRadiusLimit": 0,
+        "allowPanning": false,
+        "preserveLookDirection": false
+      },
+      "hotspots": [
+        
+      ]
+    },
+    {
+      "scene": {
+        "id": "scene-58",
+        "type": "360",
+        "image": "./assets/experiences/hts-historical-tour/360/20260714/IMG_20260714_154420_00_135.jpg",
+        "title": "almost-there - 08",
+        "description": "Placeholder description for location",
+        "tracking": {
+          "visited": false
+        },
+        "plugins": []
+      },
+      "camera": {
+        "alpha": 18.514364,
+        "beta": 1.630537,
+        "radius": 0.0001,
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "lowerRadiusLimit": 0,
+        "upperRadiusLimit": 0,
+        "allowPanning": false,
+        "preserveLookDirection": false
+      },
+      "hotspots": [
+        
+      ]
+    },
+    {
+      "scene": {
+        "id": "scene-59",
+        "type": "360",
+        "image": "./assets/experiences/hts-historical-tour/360/20260714/IMG_20260714_155104_00_139.jpg",
+        "title": "almost-there - 09",
+        "description": "Placeholder description for location",
+        "tracking": {
+          "visited": false
+        },
+        "plugins": []
+      },
+      "camera": {
+        "alpha": 18.514364,
+        "beta": 1.630537,
+        "radius": 0.0001,
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "lowerRadiusLimit": 0,
+        "upperRadiusLimit": 0,
+        "allowPanning": false,
+        "preserveLookDirection": false
+      },
+      "hotspots": [
+        
+      ]
+    },
+    {
+      "scene": {
+        "id": "scene-60",
+        "type": "360",
+        "image": "./assets/experiences/hts-historical-tour/360/20260714/IMG_20260714_160009_00_143.jpg",
+        "title": "almost-there - 10",
+        "description": "Placeholder description for location",
+        "tracking": {
+          "visited": false
+        },
+        "plugins": []
+      },
+      "camera": {
+        "alpha": 18.514364,
+        "beta": 1.630537,
+        "radius": 0.0001,
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "lowerRadiusLimit": 0,
+        "upperRadiusLimit": 0,
+        "allowPanning": false,
+        "preserveLookDirection": false
+      },
+      "hotspots": [
+        
+      ]
+    },
+    {
+      "scene": {
+        "id": "scene-61",
+        "type": "360",
+        "image": "./assets/experiences/hts-historical-tour/360/20260714/IMG_20260714_162327_00_146.jpg",
+        "title": "almost-there - 11",
+        "description": "Placeholder description for location",
+        "tracking": {
+          "visited": false
+        },
+        "plugins": []
+      },
+      "camera": {
+        "alpha": 18.514364,
+        "beta": 1.630537,
+        "radius": 0.0001,
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "lowerRadiusLimit": 0,
+        "upperRadiusLimit": 0,
+        "allowPanning": false,
+        "preserveLookDirection": false
+      },
+      "hotspots": [
+        
+      ]
+    }
+    ]
+}
